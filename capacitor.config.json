@@ -1,0 +1,10 @@
+{
+  "appId": "com.megahalal.admin",
+  "appName": "Mega Halal Admin",
+  "webDir": "public",
+  "server": {
+    "url": "https://www.megahalal.net/admin",
+    "cleartext": false,
+    "allowNavigation": ["megahalal.net", "www.megahalal.net"]
+  }
+}
