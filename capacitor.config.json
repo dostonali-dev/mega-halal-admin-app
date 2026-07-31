@@ -6,5 +6,8 @@
     "url": "https://www.megahalal.net/admin",
     "cleartext": false,
     "allowNavigation": ["megahalal.net", "www.megahalal.net"]
+  },
+  "ios": {
+    "handleApplicationNotifications": false
   }
 }
